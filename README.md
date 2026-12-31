@@ -82,3 +82,6 @@
 </div>
 
 ###
+<img data-importer="snake" src="https://raw.githubusercontent.com/abhi-codex-1/abhi-codex-1/snake-output/snake.svg" alt="Snake animation" />
+
+###
